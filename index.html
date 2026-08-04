@@ -4,106 +4,216 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <meta
+    name="description"
+    content="SmartSafe es un scooter eléctrico inteligente diseñado para adaptarse a caminos irregulares y brindar mayor comodidad y seguridad."
+  >
+
   <title>SmartSafe | Movilidad inteligente</title>
 
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <header class="encabezado">
+  <header class="encabezado" id="encabezado">
     <nav class="navegacion">
-      <h2 class="logo">SmartSafe</h2>
 
-      <div class="menu">
+      <a href="#inicio" class="logo">
+        <span class="logo-simbolo">S</span>
+        <span>SmartSafe</span>
+      </a>
+
+      <button
+        class="boton-menu"
+        id="boton-menu"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="menu" id="menu">
         <a href="#inicio">Inicio</a>
         <a href="#proyecto">Proyecto</a>
         <a href="#caracteristicas">Características</a>
         <a href="#funcionamiento">Funcionamiento</a>
         <a href="#equipo">Equipo</a>
       </div>
+
     </nav>
   </header>
 
   <main>
 
-    <section class="inicio" id="inicio">
+    <section class="hero" id="inicio">
 
-      <div class="inicio-contenido">
+      <div class="hero-fondo"></div>
 
-        <p class="etiqueta">Proyecto universitario</p>
+      <div class="hero-contenido revelar">
 
-        <h1>Movilidad inteligente para trayectos más cómodos y seguros</h1>
+        <p class="etiqueta">Proyecto universitario de innovación</p>
 
-        <p class="descripcion">
-          SmartSafe es una propuesta de transporte eléctrico diseñada para
-          ofrecer una movilidad práctica, cómoda y segura para sus usuarios,
-          incluso en calles con superficies irregulares.
+        <h1>
+          El scooter que se
+          <span>adapta al camino</span>
+        </h1>
+
+        <p class="hero-descripcion">
+          SmartSafe es una propuesta de movilidad eléctrica diseñada para
+          ofrecer trayectos más cómodos, estables y seguros en calles con
+          superficies irregulares.
         </p>
 
-        <div class="botones">
-          <a href="#proyecto" class="boton boton-principal">
-            Conoce nuestro proyecto
+        <div class="hero-botones">
+          <a href="#proyecto" class="boton boton-oscuro">
+            Conocer el proyecto
           </a>
 
-          <a href="#caracteristicas" class="boton boton-secundario">
-            Ver características
+          <a href="#funcionamiento" class="boton boton-claro">
+            Ver funcionamiento
           </a>
         </div>
 
       </div>
 
-      <div class="scooter-visual">
-        <div class="circulo"></div>
+      <div class="hero-visual revelar">
 
-        <div class="scooter-icono">
-          🛴
+        <div class="circulo-exterior">
+          <div class="circulo-interior">
+            <div class="scooter">
+              🛴
+            </div>
+          </div>
         </div>
+
+        <div class="tarjeta-flotante tarjeta-flotante-uno">
+          <span>⚙️</span>
+          <div>
+            <strong>Adaptación</strong>
+            <p>Automática</p>
+          </div>
+        </div>
+
+        <div class="tarjeta-flotante tarjeta-flotante-dos">
+          <span>🛡️</span>
+          <div>
+            <strong>Mayor</strong>
+            <p>Seguridad</p>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#proyecto" class="indicador-scroll" aria-label="Bajar al proyecto">
+        <span></span>
+      </a>
+
+    </section>
+
+    <section class="seccion seccion-clara" id="proyecto">
+
+      <div class="contenedor">
+
+        <div class="encabezado-seccion revelar">
+          <p class="subtitulo">Nuestra propuesta</p>
+          <h2>Movilidad diseñada para caminos reales</h2>
+          <p class="descripcion-seccion">
+            SmartSafe busca mejorar la experiencia de conducción mediante
+            tecnología capaz de responder a desniveles e irregularidades.
+          </p>
+        </div>
+
+        <div class="proyecto-grid">
+
+          <div class="proyecto-imagen revelar">
+            <div class="marco-prototipo">
+              <div class="linea-tecnica linea-uno"></div>
+              <div class="linea-tecnica linea-dos"></div>
+              <div class="linea-tecnica linea-tres"></div>
+
+              <div class="prototipo-icono">🛴</div>
+
+              <p>Prototipo SmartSafe</p>
+            </div>
+          </div>
+
+          <div class="proyecto-texto revelar">
+
+            <p>
+              SmartSafe es un proyecto universitario enfocado en desarrollar
+              una alternativa de transporte personal que ayude a disminuir las
+              incomodidades ocasionadas por calles irregulares.
+            </p>
+
+            <p>
+              Su sistema de elevación automática busca adaptar la estructura
+              del scooter a las condiciones del camino, proporcionando mayor
+              estabilidad, comodidad y seguridad durante el recorrido.
+            </p>
+
+            <div class="beneficios">
+
+              <div class="beneficio">
+                <span>01</span>
+                <div>
+                  <h3>Movilidad eléctrica</h3>
+                  <p>Una alternativa práctica para recorridos urbanos.</p>
+                </div>
+              </div>
+
+              <div class="beneficio">
+                <span>02</span>
+                <div>
+                  <h3>Adaptación inteligente</h3>
+                  <p>Respuesta automática ante superficies irregulares.</p>
+                </div>
+              </div>
+
+              <div class="beneficio">
+                <span>03</span>
+                <div>
+                  <h3>Mayor comodidad</h3>
+                  <p>Diseñado para mejorar la experiencia del usuario.</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
 
     </section>
 
-    <section class="seccion" id="proyecto">
+    <section class="estadisticas">
 
-      <div class="titulo-seccion">
-        <p>La propuesta</p>
-        <h2>¿Qué es SmartSafe?</h2>
-      </div>
+      <div class="contenedor estadisticas-grid">
 
-      <div class="proyecto-contenido">
-
-        <div class="texto-proyecto">
-          <p>
-            SmartSafe es un proyecto universitario enfocado en desarrollar
-            una alternativa de transporte personal capaz de adaptarse a las
-            irregularidades de las calles, reducir las incomodidades durante
-            el traslado y brindar mayor seguridad al usuario.
-          </p>
-
-          <p>
-            El scooter está pensado principalmente para personas que realizan
-            recorridos diarios por calles o caminos con superficies irregulares,
-            desniveles y otras condiciones que pueden dificultar la movilidad.
-          </p>
+        <div class="estadistica revelar">
+          <strong data-contador="100">0</strong>
+          <span>% eléctrico</span>
         </div>
 
-        <div class="datos">
+        <div class="estadistica revelar">
+          <strong data-contador="0">0</strong>
+          <span>emisiones directas</span>
+        </div>
 
-          <div class="dato">
-            <strong>100%</strong>
-            <span>Eléctrico</span>
-          </div>
+        <div class="estadistica revelar">
+          <strong data-contador="3">0</strong>
+          <span>beneficios principales</span>
+        </div>
 
-          <div class="dato">
-            <strong>Auto</strong>
-            <span>Adaptación al terreno</span>
-          </div>
-
-          <div class="dato">
-            <strong>Mayor</strong>
-            <span>Comodidad y seguridad</span>
-          </div>
-
+        <div class="estadistica revelar">
+          <strong data-contador="6">0</strong>
+          <span>integrantes del equipo</span>
         </div>
 
       </div>
@@ -112,96 +222,147 @@
 
     <section class="seccion seccion-oscura" id="caracteristicas">
 
-      <div class="titulo-seccion">
-        <p>Innovación y movilidad</p>
-        <h2>Características principales</h2>
-      </div>
+      <div class="contenedor">
 
-      <div class="tarjetas">
-
-        <article class="tarjeta">
-          <div class="icono">⚙️</div>
-          <h3>Elevación automática</h3>
-          <p>
-            Sistema automatizado que permite modificar la altura del scooter
-            para adaptarse de manera segura a las condiciones del camino.
+        <div class="encabezado-seccion encabezado-claro revelar">
+          <p class="subtitulo">Tecnología SmartSafe</p>
+          <h2>Innovación, comodidad y seguridad</h2>
+          <p class="descripcion-seccion">
+            Cada componente del proyecto busca brindar una experiencia de
+            movilidad más confiable.
           </p>
-        </article>
+        </div>
 
-        <article class="tarjeta">
-          <div class="icono">🔋</div>
-          <h3>Batería recargable</h3>
-          <p>
-            Fuente de energía eléctrica recargable que permite utilizar el
-            scooter sin generar emisiones directas durante el recorrido.
-          </p>
-        </article>
+        <div class="tarjetas">
 
-        <article class="tarjeta">
-          <div class="icono">🔒</div>
-          <h3>Mayor seguridad</h3>
-          <p>
-            Integra mecanismos de adaptación al camino y sistemas de control
-            que ayudan a proteger al usuario y mantener la estabilidad del vehículo.
-          </p>
-        </article>
+          <article class="tarjeta revelar">
+            <div class="tarjeta-numero">01</div>
+            <div class="tarjeta-icono">⚙️</div>
+            <h3>Elevación automática</h3>
+            <p>
+              Sistema automatizado que permite modificar la altura del scooter
+              para responder a las condiciones del terreno.
+            </p>
+          </article>
 
-        <article class="tarjeta">
-          <div class="icono">📱</div>
-          <h3>Tecnología inteligente</h3>
-          <p>
-            El sistema de elevación funciona mediante microcontroladores.
-            Además, la página web permite consultar el manual y las
-            instrucciones de uso del scooter.
-          </p>
-        </article>
+          <article class="tarjeta revelar">
+            <div class="tarjeta-numero">02</div>
+            <div class="tarjeta-icono">🔋</div>
+            <h3>Batería recargable</h3>
+            <p>
+              Fuente de energía eléctrica diseñada para ofrecer una movilidad
+              práctica sin emisiones directas durante el recorrido.
+            </p>
+          </article>
+
+          <article class="tarjeta revelar">
+            <div class="tarjeta-numero">03</div>
+            <div class="tarjeta-icono">🛡️</div>
+            <h3>Mayor estabilidad</h3>
+            <p>
+              El sistema busca mantener una conducción más cómoda y estable
+              frente a desniveles o superficies irregulares.
+            </p>
+          </article>
+
+          <article class="tarjeta revelar">
+            <div class="tarjeta-numero">04</div>
+            <div class="tarjeta-icono">💻</div>
+            <h3>Información digital</h3>
+            <p>
+              La página web permite consultar las características, el
+              funcionamiento y la información general del proyecto.
+            </p>
+          </article>
+
+        </div>
 
       </div>
 
     </section>
 
-    <section class="seccion" id="funcionamiento">
+    <section class="seccion seccion-funcionamiento" id="funcionamiento">
 
-      <div class="titulo-seccion">
-        <p>Uso sencillo</p>
-        <h2>¿Cómo funciona?</h2>
+      <div class="contenedor">
+
+        <div class="encabezado-seccion revelar">
+          <p class="subtitulo">Funcionamiento</p>
+          <h2>Una respuesta inteligente en cada recorrido</h2>
+        </div>
+
+        <div class="funcionamiento-grid">
+
+          <div class="linea-proceso"></div>
+
+          <article class="paso revelar">
+            <span class="paso-numero">01</span>
+            <div class="paso-icono">⚡</div>
+            <h3>Encender</h3>
+            <p>
+              El usuario activa el scooter y sus componentes electrónicos.
+            </p>
+          </article>
+
+          <article class="paso revelar">
+            <span class="paso-numero">02</span>
+            <div class="paso-icono">📡</div>
+            <h3>Detectar</h3>
+            <p>
+              El sistema identifica cambios o irregularidades en el camino.
+            </p>
+          </article>
+
+          <article class="paso revelar">
+            <span class="paso-numero">03</span>
+            <div class="paso-icono">↕️</div>
+            <h3>Adaptar</h3>
+            <p>
+              Los microcontroladores activan el mecanismo de elevación.
+            </p>
+          </article>
+
+          <article class="paso revelar">
+            <span class="paso-numero">04</span>
+            <div class="paso-icono">🛴</div>
+            <h3>Continuar</h3>
+            <p>
+              El usuario sigue su trayecto con mayor estabilidad y comodidad.
+            </p>
+          </article>
+
+        </div>
+
       </div>
 
-      <div class="pasos">
+    </section>
 
-        <div class="paso">
-          <span>01</span>
-          <h3>Encender</h3>
-          <p>
-            El usuario activa el scooter mediante su botón de encendido.
-          </p>
-        </div>
+    <section class="seccion seccion-destacada">
 
-        <div class="paso">
-          <span>02</span>
-          <h3>Detectar</h3>
-          <p>
-            El sistema identifica las condiciones e irregularidades presentes
-            en el camino.
-          </p>
-        </div>
+      <div class="contenedor">
 
-        <div class="paso">
-          <span>03</span>
-          <h3>Adaptar</h3>
-          <p>
-            Los microcontroladores activan el mecanismo de elevación para
-            ajustar la altura del scooter.
-          </p>
-        </div>
+        <div class="destacado revelar">
 
-        <div class="paso">
-          <span>04</span>
-          <h3>Conducir</h3>
-          <p>
-            El usuario continúa su recorrido con mayor estabilidad, comodidad
-            y seguridad.
-          </p>
+          <div class="destacado-texto">
+            <p class="subtitulo">Nuestra visión</p>
+            <h2>Transformar la movilidad desde la innovación</h2>
+            <p>
+              SmartSafe combina diseño, tecnología y trabajo colaborativo para
+              proponer una solución enfocada en las necesidades reales de los
+              usuarios.
+            </p>
+
+            <a href="#equipo" class="boton boton-blanco">
+              Conocer al equipo
+            </a>
+          </div>
+
+          <div class="destacado-visual">
+            <div class="onda onda-uno"></div>
+            <div class="onda onda-dos"></div>
+            <div class="onda onda-tres"></div>
+            <div class="destacado-scooter">🛴</div>
+          </div>
+
         </div>
 
       </div>
@@ -210,48 +371,80 @@
 
     <section class="seccion seccion-equipo" id="equipo">
 
-      <div class="titulo-seccion">
-        <p>Conoce a los creadores</p>
-        <h2>Nuestro equipo</h2>
+      <div class="contenedor">
+
+        <div class="encabezado-seccion revelar">
+          <p class="subtitulo">Nuestro equipo</p>
+          <h2>Las personas detrás de SmartSafe</h2>
+          <p class="descripcion-seccion">
+            Un equipo multidisciplinario comprometido con el desarrollo del proyecto.
+          </p>
+        </div>
+
+        <div class="integrantes">
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">MO</div>
+            <h3>Montse Ojeda</h3>
+            <p>Desarrollo y diseño de la página web</p>
+          </article>
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">AC</div>
+            <h3>Alondra Contreras</h3>
+            <p>Investigación y documentación</p>
+          </article>
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">CO</div>
+            <h3>Cristopher Ornelas</h3>
+            <p>Diseño y desarrollo del prototipo</p>
+          </article>
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">LR</div>
+            <h3>Lilith Ramos</h3>
+            <p>Investigación y selección de materiales</p>
+          </article>
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">CR</div>
+            <h3>Cristal Reyes</h3>
+            <p>Pruebas y evaluación del prototipo</p>
+          </article>
+
+          <article class="integrante revelar">
+            <div class="foto-integrante">AM</div>
+            <h3>Andrea Morales</h3>
+            <p>Diseño y desarrollo del prototipo</p>
+          </article>
+
+        </div>
+
       </div>
 
-      <div class="integrantes">
+    </section>
 
-        <article class="integrante">
-          <div class="foto">M</div>
-          <h3>Montse Ojeda</h3>
-          <p>Desarrollo y diseño de la página web</p>
-        </article>
+    <section class="seccion contacto">
 
-        <article class="integrante">
-          <div class="foto">A</div>
-          <h3>Alondra Contreras</h3>
-          <p>Investigación y documentación</p>
-        </article>
+      <div class="contenedor">
 
-        <article class="integrante">
-          <div class="foto">C</div>
-          <h3>Cristopher Ornelas</h3>
-          <p>Diseño y desarrollo del prototipo</p>
-        </article>
+        <div class="contacto-contenido revelar">
 
-        <article class="integrante">
-          <div class="foto">L</div>
-          <h3>Lilith Ramos</h3>
-          <p>Investigación y selección de materiales</p>
-        </article>
+          <div>
+            <p class="subtitulo">Descubre SmartSafe</p>
+            <h2>Movilidad que se adapta a ti</h2>
+            <p>
+              Conoce nuestro proyecto universitario y descubre cómo la
+              tecnología puede mejorar la experiencia de movilidad.
+            </p>
+          </div>
 
-        <article class="integrante">
-          <div class="foto">C</div>
-          <h3>Cristal Reyes</h3>
-          <p>Pruebas y evaluación del prototipo</p>
-        </article>
+          <a href="#inicio" class="boton boton-oscuro">
+            Volver al inicio
+          </a>
 
-        <article class="integrante">
-          <div class="foto">A</div>
-          <h3>Andrea Morales</h3>
-          <p>Diseño y desarrollo del prototipo</p>
-        </article>
+        </div>
 
       </div>
 
@@ -260,15 +453,24 @@
   </main>
 
   <footer>
-    <h2>SmartSafe</h2>
 
-    <p>
-      Proyecto universitario de movilidad inteligente, cómoda y segura.
-    </p>
+    <div class="contenedor footer-contenido">
 
-    <p class="derechos">
-      © <span id="anio"></span> SmartSafe
-    </p>
+      <a href="#inicio" class="logo logo-footer">
+        <span class="logo-simbolo">S</span>
+        <span>SmartSafe</span>
+      </a>
+
+      <p>
+        Proyecto universitario de movilidad inteligente.
+      </p>
+
+      <p>
+        © <span id="anio"></span> SmartSafe
+      </p>
+
+    </div>
+
   </footer>
 
   <script src="script.js"></script>
