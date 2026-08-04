@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9f8;
+  color: #18201d;
+  line-height: 1.6;
+}
+
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #e4e9e6;
+}
+
+.navegacion {
+  max-width: 1200px;
+  margin: auto;
+  min-height: 75px;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #178c5b;
+  font-size: 25px;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: #26322d;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #178c5b;
+}
+
+.inicio {
+  min-height: 90vh;
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 25px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: #dff6eb;
+  color: #14764d;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.inicio h1 {
+  max-width: 700px;
+  font-size: clamp(42px, 6vw, 75px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+
+.descripcion {
+  max-width: 650px;
+  color: #5f6c66;
+  font-size: 18px;
+}
+
+.botones {
+  margin-top: 35px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.boton {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton-principal {
+  background: #178c5b;
+  color: white;
+}
+
+.boton-principal:hover {
+  background: #106b44;
+  transform: translateY(-3px);
+}
+
+.boton-secundario {
+  border: 1px solid #178c5b;
+  color: #178c5b;
+}
+
+.boton-secundario:hover {
+  background: #e4f8ee;
+  transform: translateY(-3px);
+}
+
+.scooter-visual {
+  min-height: 450px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circulo {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  background: linear-gradient(135deg, #dff6eb, #9de3c2);
+  border-radius: 50%;
+}
+
+.scooter-icono {
+  position: relative;
+  font-size: 200px;
+  filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.15));
+  animation: flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.seccion {
+  padding: 100px 25px;
+}
+
+.titulo-seccion {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.titulo-seccion p {
+  color: #178c5b;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.titulo-seccion h2 {
+  font-size: clamp(32px, 4vw, 50px);
+}
+
+.proyecto-contenido {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.texto-proyecto {
+  font-size: 18px;
+  color: #5d6964;
+}
+
+.texto-proyecto p {
+  margin-bottom: 20px;
+}
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.dato {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 15px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(34, 72, 55, 0.08);
+}
+
+.dato strong {
+  display: block;
+  color: #178c5b;
+  font-size: 28px;
+}
+
+.dato span {
+  color: #68746f;
+  font-size: 14px;
+}
+
+.seccion-oscura {
+  background: #14241d;
+  color: white;
+}
+
+.seccion-oscura .titulo-seccion p {
+  color: #79d6a8;
+}
+
+.tarjetas {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tarjeta {
+  background: #1e3329;
+  padding: 35px 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-8px);
+  background: #274337;
+}
+
+.icono {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+  margin-bottom: 12px;
+}
+
+.tarjeta p {
+  color: #c1cec7;
+  font-size: 15px;
+}
+
+.pasos {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.paso {
+  border-top: 3px solid #178c5b;
+  padding: 25px 10px;
+}
+
+.paso span {
+  color: #178c5b;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.paso h3 {
+  margin: 10px 0;
+}
+
+.paso p {
+  color: #65716b;
+}
+
+.seccion-equipo {
+  background: #edf5f1;
+}
+
+.integrantes {
+  max-width: 950px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.integrante {
+  background: white;
+  text-align: center;
+  padding: 35px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px rgba(34, 72, 55, 0.08);
+}
+
+.foto {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #178c5b;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.integrante p {
+  color: #66736d;
+}
+
+footer {
+  background: #0d1813;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+footer h2 {
+  color: #79d6a8;
+  margin-bottom: 10px;
+}
+
+footer p {
+  color: #b7c4bd;
+}
+
+.derechos {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .inicio,
+  .proyecto-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .inicio {
+    text-align: center;
+  }
+
+  .descripcion {
+    margin: auto;
+  }
+
+  .botones {
+    justify-content: center;
+  }
+
+  .scooter-visual {
+    min-height: 350px;
+  }
+
+  .circulo {
+    width: 300px;
+    height: 300px;
+  }
+
+  .scooter-icono {
+    font-size: 160px;
+  }
+
+  .tarjetas,
+  .pasos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .datos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .navegacion {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .menu {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu a {
+    font-size: 12px;
+  }
+
+  .inicio {
+    padding-top: 50px;
+  }
+
+  .tarjetas,
+  .pasos,
+  .integrantes {
+    grid-template-columns: 1fr;
+  }
+
+  .scooter-visual {
+    min-height: 280px;
+  }
+
+  .circulo {
+    width: 250px;
+    height: 250px;
+  }
+
+  .scooter-icono {
+    font-size: 125px;
+  }
+}
